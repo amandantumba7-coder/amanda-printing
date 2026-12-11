@@ -1,6 +1,90 @@
  plain HTML/CSS/JS.
- 
- 
- 
- 
- 
+/* Artistic paint background */
+body {
+  margin: 0;
+  padding: 0;
+  background: url('assets/paint-bg.jpg') no-repeat center center fixed;
+  background-size: cover;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Glass overlay */
+.overlay {
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(6px);
+  min-height: 100vh;
+  padding: 40px;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 20px;
+}
+
+.logo {
+  width: 120px;
+  margin-bottom: 10px;
+}
+
+header h1 {
+  font-size: 3rem;
+  margin: 0;
+  background: url('assets/paint-stroke.png') no-repeat center;
+  background-size: contain;
+  padding: 20px;
+}
+
+.tagline {
+  font-size: 1.2rem;
+  color: #444;
+}
+
+/* Navigation */
+nav {
+  text-align: center;
+  margin: 20px 0;
+}
+
+nav a {
+  margin: 0 15px;
+  font-size: 1.1rem;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  padding: 8px 15px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background: rgba(255, 255, 255, 0.7);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Artistic sections */
+.section {
+  background: rgba(255, 255, 255, 0.75);
+  border-left: 10px solid #ff6f61;
+  border-right: 10px solid #ffcc00;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 12px;
+}
+
+/* Buttons */
+button {
+  background: linear-gradient(135deg, #ff6f61, #ffcc00);
+  border: none;
+  padding: 12px 25px;
+  font-size: 1rem;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
