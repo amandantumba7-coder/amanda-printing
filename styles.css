@@ -73,6 +73,7 @@ body{
 
     background-size:cover;
     background-position:center;
+    background-repeat:no-repeat;
 
     display:flex;
     justify-content:center;
@@ -80,35 +81,6 @@ body{
 
     text-align:center;
     color:white;
-}
-
-.hero-content{
-    max-width:800px;
-    padding:20px;
-}
-
-.hero-content h1{
-    font-size:4rem;
-    margin-bottom:15px;
-}
-
-.subtitle{
-    font-size:1.5rem;
-    margin-bottom:10px;
-}
-
-.description{
-    font-size:1.2rem;
-    margin-bottom:30px;
-}
-
-.hero-btn{
-    display:inline-block;
-    padding:15px 35px;
-    background:var(--teal);
-    color:white;
-    text-decoration:none;
-    border-radius:50px;
 }
 
 /* SECTIONS */
