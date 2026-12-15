@@ -81,7 +81,7 @@ body {
             rgba(0,0,0,0.45),
             rgba(0,0,0,0.45)
         ),
-        url("COVER-IMAGE.jpg");
+        url("Assets/COVER-IMAGE.jpg");
 
     background-size: cover;
     background-position: center;
