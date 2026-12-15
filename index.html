@@ -19,7 +19,7 @@
             <li><a href="#services">Services</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
-        <a href="#contact" class="quote-btn">Get a quote</a>
+        <a href="#quote" class="quote-btn">Get a quote</a>
     </nav>
 </header>
 
@@ -74,6 +74,47 @@
         </div>
     </section>
 
+    <section class="quote-section" id="quote">
+        <div class="quote-intro">
+            <p class="eyebrow">A few details to get started</p>
+            <h2>Request a print quote</h2>
+            <p>Tell us what you have in mind. We’ll open WhatsApp with your request ready to send.</p>
+        </div>
+        <form class="quote-form" id="quote-form">
+            <div class="form-field">
+                <label for="quote-name">Your name</label>
+                <input id="quote-name" name="name" autocomplete="name" required>
+            </div>
+            <div class="form-field">
+                <label for="quote-contact">Your email or phone</label>
+                <input id="quote-contact" name="contact" autocomplete="email" required>
+            </div>
+            <div class="form-field">
+                <label for="quote-product">What would you like printed?</label>
+                <select id="quote-product" name="product" required>
+                    <option value="" disabled selected>Select a product</option>
+                    <option>Business cards</option>
+                    <option>Flyers or brochures</option>
+                    <option>Banners</option>
+                    <option>Posters</option>
+                    <option>Stickers or labels</option>
+                    <option>Custom merchandise</option>
+                    <option>Something else</option>
+                </select>
+            </div>
+            <div class="form-field">
+                <label for="quote-quantity">Quantity</label>
+                <input id="quote-quantity" name="quantity" type="number" min="1" placeholder="For example, 100">
+            </div>
+            <div class="form-field form-field-wide">
+                <label for="quote-details">Project details</label>
+                <textarea id="quote-details" name="details" rows="4" placeholder="Size, finish, delivery date, or anything else we should know"></textarea>
+            </div>
+            <button type="submit" class="quote-submit">Continue to WhatsApp</button>
+            <p class="form-note">Your message will only be sent after you review and send it in WhatsApp.</p>
+        </form>
+    </section>
+
     <section class="contact" id="contact">
         <div class="contact-details">
             <h2>Let's make something memorable.</h2>
@@ -87,6 +128,7 @@
 <footer>
     <p>&copy; 2026 Amanda Printing. All rights reserved.</p>
 </footer>
+<script src="script.js" defer></script>
 </body>
 </html>
 
